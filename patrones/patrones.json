@@ -1,0 +1,207 @@
+[
+  {
+    "patron": "nadie te quiere",
+    "categoria": "exclusión",
+    "nivel_alerta": 3,
+    "variantes": [
+        "no tienes amigos",
+      "a nadie le caes bien",
+      "todes te evitan"
+
+    ]
+  },
+  {
+    "patron": "te vamos a pegar",
+    "categoria": "amenaza física",
+    "nivel_alerta": 4,
+    "variantes": [
+      "vas a ver lo que te pasa",
+      "te vamos a dar tu merecido",
+      "te vamos a romper la cara"
+    ]
+  },
+  {
+    "patron": "eres un tonto",
+    "categoria": "insulto",
+    "nivel_alerta": 3,
+    "variantes": [
+      "que tarado que eres",
+      "eres un completo imbécil",
+      "que tonta que eres",
+      "que ridícula que estás"
+    ]
+  },
+  {
+    "patron": "no le hablen",
+    "categoria": "exclusión grupal",
+    "nivel_alerta": 2,
+    "variantes": [
+      "borrenlo del grupo",
+      "hagamosle la ley del hielo"
+
+    ]
+  },
+  {
+    "patron": "vete de aquí",
+    "categoria": "rechazo",
+    "nivel_alerta": 2,
+    "variantes": [
+      "fuera de aquí",
+      "andate ya",
+      "largate"
+    ]
+  },
+  {
+    "patron": "ojalá te mueras",
+    "categoria": "amenaza grave",
+    "nivel_alerta": 5,
+    "variantes": [
+      "el mundo estaría mejor sin ti",
+      "hazle un favor a todos y vete",
+      "matate"
+    ]
+  },
+  {
+    "patron": "eres un fracasado",
+    "categoria": "humillación",
+    "nivel_alerta": 3,
+    "variantes": [
+      "no sirves para nada",
+      "eres la decepción de todos"
+
+    ]
+  },
+  {
+    "patron": "que feo que eres",
+    "categoria": "burla pública",
+    "nivel_alerta": 2,
+    "variantes": [
+      "mirá como camina",
+      "que fea que eres",
+      "que horrible que eres"
+    ]
+  },
+  {
+    "patron": "no vales la pena",
+    "categoria": "desvalorización",
+    "nivel_alerta": 3,
+    "variantes": [
+      "no sirves para nada",
+      "eres completamente inútil",
+      "don nadie"
+    ]
+  },
+  {
+    "patron": "jajaja",
+    "categoria": "burla pública",
+    "nivel_alerta": 1,
+    "variantes": [
+        "jojojo",
+        "jiji"
+    ]
+  },
+  {
+    "patron": "eres una basura",
+    "categoria": "insulto grave",
+    "nivel_alerta": 4,
+    "variantes": [
+      "eres lo peor",
+      "das asco"
+    ]
+  },
+  {
+    "patron": "mejor cállate",
+    "categoria": "silenciamiento",
+    "nivel_alerta": 2,
+    "variantes": [
+      "nadie te preguntó",
+      "guarda tus comentarios"
+    ]
+  },
+  {
+    "patron": "que asco das",
+    "categoria": "repulsión",
+    "nivel_alerta": 3,
+    "variantes": [
+      "eres repugnante",
+      "me enfermas",
+      "tatay"
+    ]
+  },
+  {
+    "patron": "te odio",
+    "categoria": "rechazo emocional",
+    "nivel_alerta": 2,
+    "variantes": [
+      "no te aguanto",
+      "me desagradas",
+      "me caes mal",
+      "no te soporto"
+    ]
+  },
+  {
+    "patron": "todos se burlan de ti",
+    "categoria": "manipulación social",
+    "nivel_alerta": 3,
+    "variantes": [
+      "todo el mundo sabe lo que eres",
+      "todos piensan mal de ti"
+    ]
+  },
+  {
+    "patron": "gorda",
+    "categoria": "burla por apariencia",
+    "nivel_alerta": 2,
+    "variantes": [
+      "bola de sebo",
+      "cara de pizza",
+      "pata",
+      "cara de papa",
+      "pou"
+
+    ]
+  },
+  {
+    "patron": "sopa",
+    "categoria": "discriminación",
+    "nivel_alerta": 4,
+    "variantes": [
+      "no seas tan afeminado",
+      "actúa normal",
+      "marimacho",
+      "marimacha"
+    ]
+  },
+  {
+    "patron": "pobreton",
+    "categoria": "bullying económico",
+    "nivel_alerta": 3,
+    "variantes": [
+      "vives en una pocilga",
+      "tu ropa es de segunda",
+      "pobre"
+    ]
+  },
+  {
+    "patron": "sube tus fotos",
+    "categoria": "acoso sexual",
+    "nivel_alerta": 5,
+    "variantes": [
+      "muestra más",
+      "sé que quieres",
+      "pasa pack",
+      "envía fotos desnuda"
+    ]
+  },
+  {
+    "patron": "nadie te cree",
+    "categoria": "manipulación psicológica",
+    "nivel_alerta": 3,
+    "variantes": [
+      "eres un mentiroso",
+      "inventas cosas para llamar la atención",
+      "todos saben que mientes"
+
+    ]
+  }
+]

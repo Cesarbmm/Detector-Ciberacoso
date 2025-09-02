@@ -1,0 +1,1 @@
+Un sistema puede fallar si no se refuerza con otros elementos críticos. Cuando un sistema no detecta intrusiones, el riesgo aumenta. Sin un sistema de respaldo, el entorno es vulnerable.

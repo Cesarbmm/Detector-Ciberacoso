@@ -1,0 +1,4 @@
+ID del mensaje,Mensaje de Entrada,Patrones Buscados,Comentario o Error,¿Detectado?,Posicion(es),Algoritmo Usado,Nivel de Alerta
+Mensaje_3.txt,Matate,ojalá te mueras,"Detectado como amenaza grave con variante(s): el mundo estaría mejor sin ti, hazle un favor a todos y vete, matate",Si,0,KMP,5
+Mensaje_3.txt,das asco,eres una basura,"Detectado como insulto grave con variante(s): eres lo peor, das asco",Si,33,KMP,4
+Mensaje_3.txt,No te soporto,te odio,"Detectado como rechazo emocional con variante(s): no te aguanto, me desagradas, me caes mal, no te soporto",Si,18,KMP,2

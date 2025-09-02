@@ -1,0 +1,7 @@
+ID del mensaje,Mensaje de Entrada,Patrones Buscados,Comentario o Error,¿Detectado?,Posicion(es),Algoritmo Usado,Nivel de Alerta
+Mensaje_1.txt,no tienes amigos,nadie te quiere,"Detectado como exclusión con variante(s): no tienes amigos, a nadie le caes bien, todes te evitan",Si,26,KMP,3
+Mensaje_1.txt,Eres un completo imbécil,eres un tonto,"Detectado como insulto con variante(s): que tarado que eres, eres un completo imbécil, que tonta que eres, que ridícula que estás",Si,0,KMP,3
+Mensaje_1.txt,Borrenlo del grupo,no le hablen,"Detectado como exclusión grupal con variante(s): borrenlo del grupo, hagamosle la ley del hielo",Si,69,KMP,2
+Mensaje_1.txt,No sirves para nada,eres un fracasado,"Detectado como humillación con variante(s): no sirves para nada, eres la decepción de todos",Si,92,KMP,3
+Mensaje_1.txt,No sirves para nada,no vales la pena,"Detectado como desvalorización con variante(s): no sirves para nada, eres completamente inútil, don nadie",Si,92,KMP,3
+Mensaje_1.txt,todos piensan mal de ti,todos se burlan de ti,"Detectado como manipulación social con variante(s): todo el mundo sabe lo que eres, todos piensan mal de ti",Si,44,KMP,3

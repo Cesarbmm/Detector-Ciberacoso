@@ -1,0 +1,18 @@
+ID del mensaje,Mensaje de Entrada,Patrones Buscados,Comentario o Error,¿Detectado?,Posicion(es),Algoritmo Usado,Nivel de Alerta
+,nadie te quiere,nadie te quiere,"Detectado como exclusión con variante(s): no tienes amigos, a nadie le caes bien, todes te evitan",Si,19,KMP,3
+,te vamos a pegar,te vamos a pegar,"Detectado como amenaza física con variante(s): vas a ver lo que te pasa, te vamos a dar tu merecido, te vamos a romper la cara",Si,99,KMP,4
+,eres un tonto,eres un tonto,"Detectado como insulto con variante(s): que tarado que eres, eres un completo imbécil, que tonta que eres, que ridícula que estás",Si,175,KMP,3
+,no le hablen,no le hablen,"Detectado como exclusión grupal con variante(s): borrenlo del grupo, hagamosle la ley del hielo",Si,300,KMP,2
+,vete de aquí,vete de aquí,"Detectado como rechazo con variante(s): fuera de aquí, andate ya, largate",Si,399,KMP,2
+,ojalá te mueras,ojalá te mueras,"Detectado como amenaza grave con variante(s): el mundo estaría mejor sin ti, hazle un favor a todos y vete, matate",Si,503,KMP,5
+,eres un fracasado,eres un fracasado,"Detectado como humillación con variante(s): no sirves para nada, eres la decepción de todos",Si,592,KMP,3
+,jajaja,jajaja,"Detectado como burla pública con variante(s): jojojo, jiji",Si,774,KMP,1
+,eres una basura,eres una basura,"Detectado como insulto grave con variante(s): eres lo peor, das asco",Si,856,KMP,4
+,mejor cállate,mejor cállate,"Detectado como silenciamiento con variante(s): nadie te preguntó, guarda tus comentarios",Si,979,KMP,2
+,todos se burlan de ti,todos se burlan de ti,"Detectado como manipulación social con variante(s): todo el mundo sabe lo que eres, todos piensan mal de ti",Si,1324,KMP,3
+,gorda,gorda,"Detectado como burla por apariencia con variante(s): bola de sebo, cara de pizza, pata, cara de papa, pou",Si,1421,KMP,2
+,sopa,sopa,"Detectado como discriminación con variante(s): no seas tan afeminado, actúa normal, marimacho, marimacha",Si,1548,KMP,4
+,pobre,pobreton,"Detectado como bullying económico con variante(s): vives en una pocilga, tu ropa es de segunda, pobre",Si,1640,KMP,3
+,pobreton,pobreton,"Detectado como bullying económico con variante(s): vives en una pocilga, tu ropa es de segunda, pobre",Si,1640,KMP,3
+,sube tus fotos,sube tus fotos,"Detectado como acoso sexual con variante(s): muestra más, sé que quieres, pasa pack, envía fotos desnuda",Si,1742,KMP,5
+,nadie te cree,nadie te cree,"Detectado como manipulación psicológica con variante(s): eres un mentiroso, inventas cosas para llamar la atención, todos saben que mientes",Si,1895,KMP,3
